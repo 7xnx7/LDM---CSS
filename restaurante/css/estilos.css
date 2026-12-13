@@ -1,0 +1,88 @@
+body {
+    background-color: #f5f0e1;
+    color: #3e2f1c;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.cabecera {
+    background-color: #556b2f;
+    color: #ffffff;
+}
+
+.titulo {
+    font-size: xx-large;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 70px;
+}
+
+.eslogan {
+    font-style: italic;
+    line-height: 50px;
+}
+
+.apartado {
+    background-color: #e3dcc2;
+    color: #556b2f;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 50px;
+}
+
+.texto {
+    font-size: large;
+}
+
+.menu {
+    list-style-type: none;
+    font-size: x-large;
+    line-height: 50px;
+}
+
+.ingredientes {
+    list-style-type: square;
+    list-style-position: inside;
+    line-height: 30px;
+}
+
+.pasos {
+    list-style-type: decimal;
+    list-style-position: inside;
+    line-height: 30px;
+}
+
+.enlace {
+    color: #8b4513;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace:hover {
+    color: #556b2f;
+    text-decoration: underline;
+}
+
+.descarga {
+    font-size: large;
+    line-height: 50px;
+}
+
+.pie {
+    background-color: #3e2f1c;
+}
+
+.texto-pie {
+    line-height: 50px;
+}
+
+.enlace-pie {
+    color: #f5f0e1;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace-pie:hover {
+    color: #e3dcc2;
+    text-decoration: underline;
+}
